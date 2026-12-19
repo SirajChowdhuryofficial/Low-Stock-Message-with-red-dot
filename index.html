@@ -1,0 +1,40 @@
+
+<div class="inventory-urgency">
+  <span class="inventory-dot"></span>
+  <span>Only 105 left in stock</span>
+</div>
+
+<style>
+.inventory-urgency {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333333;
+  line-height: 1.4;
+}
+
+.inventory-dot {
+  width: 9px;
+  height: 9px;
+  min-width: 9px;
+  background-color: #E53935;
+  border-radius: 50%;
+  display: inline-block;
+  animation: inventoryPulse 1.5s infinite;
+}
+
+@keyframes inventoryPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(229, 57, 53, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(229, 57, 53, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(229, 57, 53, 0);
+  }
+}
+</style>
